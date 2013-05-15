@@ -21,13 +21,16 @@ You should consult the release notes :-)
 <tr><th>Release number</th><th>Timeframe</th><th>Description of contents</th></tr>
 </thead>
 <tr>
-<td>1.2.0</td><td>Early 2013</td><td>Collection of statistics for regional authority. Issue #12</td>
+<td>2.0</td><td>End of May 2013</td><td>Collection of statistics for regional authority. Issue #12</td>
 </tr>
 <tr>
-<td>2.0.0</td><td>Feb 2013</td><td>Introduces the new certificate regime. Issue #11</td>
+<td>2.1</td><td>June 2013</td><td>Introduces the new certificate regime. Issue #11</td>
 </tr>
 <tr>
-<td>2.1.0</td><td>April 2013</td><td>Various enhancements like for instance improvement of performance</td>
+<td>2.2</td><td>April 2013</td><td>Various enhancements like for instance improvement of performance</td>
+</tr>
+<tr>
+<td>3.0</td><td>TBD</td><td>AS2 as replacement or addition to the START protocol</td>
 </tr>
 </table>
 
