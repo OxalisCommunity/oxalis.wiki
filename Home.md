@@ -8,7 +8,7 @@ This wiki assumes that you have heard about Oasis, UBL, CEN/BII, PEPPOL etc. If 
 
 # Governance of Oxalis
 
-[Governance](https://github.com/difi/oxalis/wiki/Governance-of-Oxalis)
+Governance is done according to the [Oxalis governance guidelines](https://github.com/difi/oxalis/wiki/Governance-of-Oxalis)
 
 ## Oxalis compared to PEPPOL CIPA
 
