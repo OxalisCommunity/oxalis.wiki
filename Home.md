@@ -1,17 +1,11 @@
-Welcome to the oxalis wiki!
+The Oxalis system is an enhancement of the PEPPOL Sample Implementation and can be used used as a complete standalone PEPPOL solution or as an API component from your own code. Out of the box it persists inbound messages to the filesystem. Persistence have been modularized so you can provide your own implementation if you need to send inbound messages to a message queue, a workflow engine, a document archive or others.
 
-Contains information related to the Norwegian implementation of a PEPPOL Access Point, named Oxalis.
+It comes with a basic command line tool for sending messages (oxalis-standalone), which has been improved and is now capable of sending multiple files. Binary distributions are available at Maven Central.
 
-Nigel Parker came up with the name "Oxalis", which is the latin name for a flower.
+## Technical Information
 
-This wiki assumes that you have heard about Oasis, UBL, CEN/BII, PEPPOL etc. If not, well sorry!
+The Latest technical news is available at : https://www.oxalis.network/technical-information
 
-# Governance of Oxalis
+## Are you Contributor?
 
-Governance is done according to the [Oxalis governance guidelines](https://github.com/difi/oxalis/wiki/Governance-of-Oxalis)
-
-## Oxalis compared to PEPPOL CIPA
-
-Difi as a regional authority has decided to continue the maintainance of Oxalis in order to provide the large amount of Norwegian access points with an implementation of a PEPPOL access point. Due to the fact that so many access point are running Oxalis in production, Difi wishes to support the existing operators by providing an implementation which is maintained and supported locally in accordance with the requirements set forth in the Transport Infrastructure Agreement (TIA) entered into with Difi.
-
-CIPA e-Delivery is the official sample implementation of the OpenPEPPOL transport infrastructure. It is maintained and supported by the Directorate-General for Informatics (DIGIT) and funded by the ISA programme of the European Commission.
+We are actively looking for contributors who can contribute to Oxalis and associated Git repositories. You can start fixing issues by selecting any existing issue or you can add new feature. Please refer Pull request Checklist while generating new pull request. Team will review your code, if it will meet desired goal, and will be according to standards and guidelines then it will be merged to master.
