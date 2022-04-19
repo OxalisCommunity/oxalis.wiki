@@ -1,1 +1,1 @@
-TODO - Available for contribution
+TODO - item available for contribution
