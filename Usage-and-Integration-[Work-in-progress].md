@@ -37,7 +37,7 @@ Docker images can be found at https://hub.docker.com/r/norstella/oxalis/tags
 
 You can run the image via the following command :
 
-docker run --rm -id -v "/somelocation:/oxalis/conf" -v "/somelocation/ext:/oxalis/ext" -v "/somelocation/plugin:/oxalis/plugin" -v "/somelocation/outbound:/oxalis/outbound" -v "/somelocation/inbound:/oxalis/inbound" --name "yourcontainername"  -p 8080:8080 norstella/oxalis:latest
+`docker run --rm -id -v "/somelocation:/oxalis/conf" -v "/somelocation/ext:/oxalis/ext" -v "/somelocation/plugin:/oxalis/plugin" -v "/somelocation/outbound:/oxalis/outbound" -v "/somelocation/inbound:/oxalis/inbound" --name "yourcontainername"  -p 8080:8080 norstella/oxalis:latest`
 
 Please be sure to provide the correct volume and port mappings
 
