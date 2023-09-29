@@ -40,3 +40,11 @@ So, it is out of scope at this moment, unless OMT decide to support this in near
 Oxalis 6.1.1 and Oxalis-AS4 6.1.1 support sending both EUSR and TSR  from SP AP to OO AP
 
 
+**Reference**: 
+* Peppol Reporting – Guideline for Service Providers : https://docs.peppol.eu/edelivery/changelog/2023-08/2023-08-20%20Peppol%20Reporting%20-%20SP%20Guideline%20v2.0.pdf 
+* Webinar – EUSR: https://openpeppol.atlassian.net/wiki/spaces/EDNCC/pages/3156475905/2023.09.19+Webinar+reporting+specifications
+* TSR BIS Specification: https://docs.peppol.eu/edelivery/specs/reporting/tsr/bis/
+* EUSR BIS Specification: https://docs.peppol.eu/edelivery/specs/reporting/eusr/bis/
+* Peppol Business Message Envelope specification: https://docs.peppol.eu/edelivery/envelope/Peppol-EDN-Business-Message-Envelope-2.0.1-2023-08-17.pdf 
+* eDelivery Specification: https://docs.peppol.eu/edelivery/
+* eDEC Code Lists: https://docs.peppol.eu/edelivery/codelists/index.html
