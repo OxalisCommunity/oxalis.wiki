@@ -5,11 +5,10 @@ Peppol Business Message Envelope specification [SBDH v2.0.1](https://docs.peppol
 Oxalis is supporting this specification since version Oxalis 6.1.1/Oxalis-AS4 6.1.1
 
 ## Reporting Specification 
-Peppol “[Transaction Statistics Reporting](https://docs.peppol.eu/edelivery/specs/reporting/tsr/)” and Peppol “[End User Statistics Reporting](https://docs.peppol.eu/edelivery/specs/reporting/eusr/)” is mandatory from 1st January 2024 (2024-01-01).
+Peppol “[Transaction Statistics Reporting](https://docs.peppol.eu/edelivery/specs/reporting/tsr/)” and Peppol “[End User Statistics Reporting](https://docs.peppol.eu/edelivery/specs/reporting/eusr/)” is mandatory from 1st January 2024.
 Current Transaction Statistics Reporting(TSR) specification version is 1.0.2 and End User Statistics Reporting(EUSR) specification version is 1.1.1.   
 
 To support Peppol Reporting, Peppol AP/SP need to perform following activities:
-
 * Data Gathering or Collection
 * Data Preparation or Aggregation 
 * Report Validation
@@ -33,12 +32,59 @@ AP service provider can capture data from SBDH & AS4 message transmission by cre
 1. “**C1Country**”: The Country code of Sender End User –  ”Available in SBDH header _StandardBusinessDocumentHeader/BusinessScope/Scope[Type=”COUNTRY_C1”] _” – Column/Field used in both TSR, EUSR
 1. “**C4Country**”: The Country code of Receiver End User – ”There is no “field” in the transmitted data to hold the C4 country code, C3 must retrieved it from SP based on its KYC. If the specific Receiver has a Business Card for the Peppol Directory, then the Country Code required for reporting should match the Country Code of the Business Card” – Column/Field  used in both TSR, EUSR
 1. “**End User ID**”: This is implementation specific to each Service Provider and used to aggregate data - Column/Field used in EUSR only
-
 ### Sample Inbound reporting fields code snippet 
+// SampleReceiptPersister class which extends network.oxalis.api.persist.ReceiptPersister
 
 
+@Singleton
+@Type("SampleReceiptPersister")
+public class SampleReceiptPersister implements ReceiptPersister {
+    
+    private static final Logger LOGGER = LoggerFactory.getLogger(SampleReceiptPersister.class);
+    private final X509Certificate myAccessPointCertificate;
+
+    //Additional variable below if required
+
+    
+    @Inject
+    public SampleReceiptPersister (@Named("inbound") Path inboundFolder, 
+    	X509Certificate myAccessPointCertificate, EvidenceFactory evidenceFactory) {
+	this.inboundFolder = inboundFolder;
+	this.myAccessPointCertificate = myAccessPointCertificate;
+	this.evidenceFactory = evidenceFactory;
+    }
+    
+    
+    @Override
+    public void persist(InboundMetadata inboundMetadata, Path payloadPath) throws IOException {
+
+
+	//Other code omitted below and above, only reporting specific code for illustration purpose
+
+	LOGGER.debug("##############################  Inbound reporting fields start ###############################################");
+        LOGGER.debug("ExchangeTime:" + inboundMetadata.getTimestamp());  //exchange time in UTC, precision up to second
+        LOGGER.debug("direction:" + "IN");
+        LOGGER.debug("C2SeatID:" + CertificateUtils.extractCommonName(inboundMetadata.getCertificate()));
+        LOGGER.debug("C3SeatID:" + CertificateUtils.extractCommonName(myAccessPointCertificate));
+
+        LOGGER.debug("DocTypeIDValue:" + inboundMetadata.getHeader().getDocumentType().getIdentifier());
+        LOGGER.debug("DocTypeIDScheme:" + inboundMetadata.getHeader().getDocumentType().getScheme().getIdentifier());
+        LOGGER.debug("ProcessIDValue:" + inboundMetadata.getHeader().getProcess().getIdentifier());
+        LOGGER.debug("processIDScheme:" + inboundMetadata.getHeader().getProcess().getScheme().getIdentifier());
+        LOGGER.debug("TransportProtocol:" + inboundMetadata.getProtocol().getIdentifier());
+        LOGGER.debug("C1CountryCode:" + inboundMetadata.getHeader().getC1CountryIdentifier());
+        LOGGER.debug("C4CountryCode:" + retrieveC4CC()); //C3 AP must retrieved it from SP based on its KYC. Use additional header fields to retrieve that
+        LOGGER.debug("EndUserID:" + retrieveC4CC())); //C3 AP must retrieved it from SP based on its KYC. Use additional header fields to retrieve that
+	LOGGER.debug("##############################  Inbound reporting fields end ###############################################");
+	
+	// Additional receipt and reporting data persistance logic below. 
+    
+    
+    }
+}
 
 ### Sample Outbound reporting fields code snippet 
+
 
 
 ## Data Preparation or Aggregation
