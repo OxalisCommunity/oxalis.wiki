@@ -34,6 +34,13 @@ AP service provider can capture data from SBDH & AS4 message transmission by cre
 1. “**C4Country**”: The Country code of Receiver End User – ”There is no “field” in the transmitted data to hold the C4 country code, C3 must retrieved it from SP based on its KYC. If the specific Receiver has a Business Card for the Peppol Directory, then the Country Code required for reporting should match the Country Code of the Business Card” – Column/Field  used in both TSR, EUSR
 1. “**End User ID**”: This is implementation specific to each Service Provider and used to aggregate data - Column/Field used in EUSR only
 
+### Sample Inbound reporting fields code snippet 
+
+
+
+### Sample Outbound reporting fields code snippet 
+
+
 ## Data Preparation or Aggregation
 For specific reporting period(i.e., from 1st till last day of month), SP need to prepare data by aggregating it.  Data aggregation feature is solely dependent on database that SP is/will be using. 
 
