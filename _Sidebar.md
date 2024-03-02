@@ -7,6 +7,6 @@
 * [Usage-and-Integration](https://github.com/OxalisCommunity/oxalis/wiki/Usage-and-Integration-%5BWork-in-progress%5D)
 * [Onboarding-and-Testing](https://github.com/OxalisCommunity/oxalis/wiki/Onboarding-and-Testing)
 * [Supported-Profiles](https://github.com/OxalisCommunity/oxalis/wiki/Supported-Profiles)
-* [Peppol-Reporting](https://github.com/OxalisCommunity/oxalis/wiki/Peppol-Reporting-%E2%80%90-WIP)
+* [Peppol-Reporting](https://github.com/OxalisCommunity/oxalis/wiki/Peppol-Reporting)
 * [Known-Limitation-and-Strategic-decision](https://github.com/OxalisCommunity/oxalis/wiki/Known-Limitation-and-Strategic-decision)
 * [Oxalis-Java-17-Support](https://github.com/OxalisCommunity/oxalis/wiki/Oxalis-Java-17-Support)
