@@ -6,7 +6,7 @@ Oxalis is supporting this specification since version Oxalis 6.1.1/Oxalis-AS4 6.
 
 ## Reporting Specification 
 Peppol “[Transaction Statistics Reporting](https://docs.peppol.eu/edelivery/specs/reporting/tsr/)” and Peppol “[End User Statistics Reporting](https://docs.peppol.eu/edelivery/specs/reporting/eusr/)” is mandatory from 1st January 2024.
-Current Transaction Statistics Reporting(TSR) specification version is 1.0.2 and End User Statistics Reporting(EUSR) specification version is 1.1.1.   
+Current Transaction Statistics Reporting(TSR) specification version is 1.0.2 and End User Statistics Reporting(EUSR) specification version is 1.1.1. 
 
 To support Peppol Reporting, Peppol AP/SP need to perform following activities:
 * Data Gathering/Collection
@@ -151,5 +151,6 @@ _If not rejected_, messages with a missing C1 country code MUST be counted for T
 * TSR BIS Specification: https://docs.peppol.eu/edelivery/specs/reporting/tsr/bis/
 * EUSR BIS Specification: https://docs.peppol.eu/edelivery/specs/reporting/eusr/bis/
 * Peppol Business Message Envelope specification: https://docs.peppol.eu/edelivery/envelope/Peppol-EDN-Business-Message-Envelope-2.0.1-2023-08-17.pdf 
+* Reporting Github: https://github.com/OpenPEPPOL/edec-reporting
 * eDelivery Specification: https://docs.peppol.eu/edelivery/
 * eDEC Code Lists: https://docs.peppol.eu/edelivery/codelists/index.html
