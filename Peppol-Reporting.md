@@ -9,8 +9,8 @@ Peppol “[Transaction Statistics Reporting](https://docs.peppol.eu/edelivery/sp
 Current Transaction Statistics Reporting(TSR) specification version is 1.0.2 and End User Statistics Reporting(EUSR) specification version is 1.1.1.   
 
 To support Peppol Reporting, Peppol AP/SP need to perform following activities:
-* Data Gathering or Collection
-* Data Preparation or Aggregation 
+* Data Gathering/Collection
+* Data Preparation/Aggregation 
 * Report Validation
 * Data Transmission
 
