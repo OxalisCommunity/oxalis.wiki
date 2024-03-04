@@ -88,20 +88,20 @@ public class SampleReceiptPersister implements ReceiptPersister {
 
         //Other code omitted below and above, only reporting specific code for illustration purpose
 
-        log.debug("##############################  Outbound reporting fields start ###############################################");
-        log.debug("ExchangeTime:" + transmissionResponse.getTimestamp()); //exchange time in UTC, precision up to second
-        log.debug("direction:" + "OUT");
-        log.debug("C2SeatID:" + sendingAccessPointCommonName); //Sending Access Point common name set via variable 
-        log.debug("C3SeatID:" + CertificateUtils.extractCommonName(transmissionRequest.getEndpoint().getCertificate()));
-        log.debug("DocTypeIDValue:" + transmissionResponse.getHeader().getDocumentType().getIdentifier());
-        log.debug("DocTypeIDScheme:" + transmissionResponse.getHeader().getDocumentType().getScheme().getIdentifier());
-        log.debug("ProcessIDValue:" + transmissionResponse.getHeader().getProcess().getIdentifier());
-        log.debug("processIDScheme:" + transmissionResponse.getHeader().getProcess().getScheme().getIdentifier());
-        log.debug("TransportProtocol:" + transmissionRequest.getEndpoint().getTransportProfile().getIdentifier());
-        log.debug("C1CountryCode:" + transmissionResponse.getHeader().getC1CountryIdentifier());
-        log.debug("C4CountryCode:" + ""); //C4 AP must send it empty because receiver (c4) country code is Not known to sending side
-        log.debug("EndUserID:" + retrieveC1EndUserId()); //C2 AP must retrieved it from SP based on its KYC. Use additional header fields to retrieve that
-        log.debug("##############################  Outbound reporting fields end ###############################################");
+	LOGGER.debug("##############################  Outbound reporting fields start ###############################################");
+        LOGGER.debug("ExchangeTime:" + transmissionResponse.getTimestamp()); //exchange time in UTC, precision up to second
+        LOGGER.debug("direction:" + "OUT");
+        LOGGER.debug("C2SeatID:" + sendingAccessPointCommonName); //Sending Access Point common name set via variable 
+        LOGGER.debug("C3SeatID:" + CertificateUtils.extractCommonName(transmissionRequest.getEndpoint().getCertificate()));
+        LOGGER.debug("DocTypeIDValue:" + transmissionResponse.getHeader().getDocumentType().getIdentifier());
+        LOGGER.debug("DocTypeIDScheme:" + transmissionResponse.getHeader().getDocumentType().getScheme().getIdentifier());
+        LOGGER.debug("ProcessIDValue:" + transmissionResponse.getHeader().getProcess().getIdentifier());
+        LOGGER.debug("processIDScheme:" + transmissionResponse.getHeader().getProcess().getScheme().getIdentifier());
+        LOGGER.debug("TransportProtocol:" + transmissionRequest.getEndpoint().getTransportProfile().getIdentifier());
+        LOGGER.debug("C1CountryCode:" + transmissionResponse.getHeader().getC1CountryIdentifier());
+        LOGGER.debug("C4CountryCode:" + ""); //C4 AP must send it empty because receiver (c4) country code is Not known to sending side
+        LOGGER.debug("EndUserID:" + retrieveC1EndUserId()); //C2 AP must retrieved it from SP based on its KYC. Use additional header fields to retrieve that
+	LOGGER.debug("##############################  Outbound reporting fields end ###############################################");
 
         // Additional logic    
 
