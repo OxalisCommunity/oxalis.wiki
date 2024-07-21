@@ -65,3 +65,11 @@ To be further documented
 
 
 ## 4. Outbound with oxalis-standalone.jar (Outgoing)
+Place oxalis (e.g. oxalis-distribution-6.6.0-distro) and oxalis-as4 (e.g. oxalis-as4-6.6.0-dist) in classpath. Make sure oxalis.conf is configured with relevant details. You can send document to Peppol network using below commands: 
+
+For windows:
+`java -cp "D:\oxalis-distribution-6.6.0-distro\bin\*;D:\oxalis-as4-6.6.0-dist\*" eu.sendregning.oxalis.Main -f "D:\document.xml" `
+
+For Linux:
+`java -cp "D:\oxalis-distribution-6.6.0-distro\bin\*:D:\oxalis-as4-6.6.0-dist\*" eu.sendregning.oxalis.Main -f "D:\document.xml" `
+
