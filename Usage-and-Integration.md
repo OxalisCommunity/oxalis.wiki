@@ -1,6 +1,3 @@
-TODO - item available for contribution
-
-
 ## 0.General configuration
 
 In order to work correctly you need to tell oxalis what configuration should be used. There are three things that need to be done :
@@ -29,7 +26,6 @@ Basic setup for this is described in : https://github.com/OxalisCommunity/oxalis
 
 The AS4 extention andhow to implement this is described in the following document : https://github.com/OxalisCommunity/Oxalis-AS4/blob/master/docs/installation/tomcat.md
 
-COMMON ISSUES TO BE DOCUMENTED
 
 ## 2. Oxalis running as a docker image (Incoming)
 
@@ -40,8 +36,6 @@ You can run the image via the following command :
 `docker run --rm -id -v "/somelocation:/oxalis/conf" -v "/somelocation/ext:/oxalis/ext" -v "/somelocation/plugin:/oxalis/plugin" -v "/somelocation/outbound:/oxalis/outbound" -v "/somelocation/inbound:/oxalis/inbound" --name "yourcontainername"  -p 8080:8080 norstella/oxalis:latest`
 
 Please be sure to provide the correct volume and port mappings
-
-COMMON ISSUES TO BE DOCUMENTED
 
 
 ## 3. Oxalis run as standalone server/Jetty (Incoming)
@@ -69,19 +63,5 @@ Within the bin directory you can start the server with the run.sh or run.bat com
 In the conf directory you need to define your oxalis.conf as described in :
 To be further documented
 
-COMMON ISSUES TO BE DOCUMENTED
 
 ## 4. Outbound with oxalis-standalone.jar (Outgoing)
-To be documented
-
-
-
-
-COMMON ISSUES TO BE DOCUMENTED
-
-
-
-For more information, contact: https://www.oxalis.network/ or Email: oxalis@norstella.no
-
-Oxalis Contributors: https://github.com/orgs/OxalisCommunity/people
-
