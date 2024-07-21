@@ -11,13 +11,13 @@ This is based on guidelines from [SimVer](https://simver.org/) or [SemVer](http:
 **Patch releases**: Bug fixing only. Backwards compatibility can be expected.
 
 ## Compatibility between releases
-In general backward compatibility is an objective, however not always easy to achieve. I.e. changing some of the underlying dependencies, might cause problems.
+In general backward compatibility is an objective, however not always easy to achieve i.e., changing some of the underlying dependencies, might cause problems.
 
 You should consult the release notes :-)
 
 # Oxalis roadmap
 * [Oxalis Public Roadmap](https://github.com/orgs/OxalisCommunity/projects/12) -  Available to all users
-* [Oxalis Internal Roadmap](https://github.com/orgs/OxalisCommunity/projects/11) - Available to paying member (Gold and Regular)
+* [Oxalis Internal Roadmap](https://github.com/orgs/OxalisCommunity/projects/11) - Available to paying member (Gold Members)
 * [Oxalis Developer Roadmap](https://github.com/orgs/OxalisCommunity/projects/13) - Available to Developer and/or contributors
 
 # Change management Board
