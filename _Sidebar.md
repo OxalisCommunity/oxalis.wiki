@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/OxalisCommunity/oxalis/wiki)
 * [Governance-of-Oxalis](https://github.com/OxalisCommunity/oxalis/wiki/Governance-of-Oxalis)
-* [License](https://github.com/OxalisCommunity/oxalis/wiki/License)
+* [License-&-COPYRIGHT](https://github.com/OxalisCommunity/oxalis/wiki/License-&-COPYRIGHT)
 * [Installation-and-Configuration](https://github.com/OxalisCommunity/oxalis/wiki/Installation-and-Configuration-%5Bwork-in-progress%5D)
 * [Usage-and-Integration](https://github.com/OxalisCommunity/oxalis/wiki/Usage-and-Integration-%5BWork-in-progress%5D)
 * [Onboarding-and-Testing](https://github.com/OxalisCommunity/oxalis/wiki/Onboarding-and-Testing)
