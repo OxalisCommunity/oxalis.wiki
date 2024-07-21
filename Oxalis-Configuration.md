@@ -4,7 +4,8 @@
     path="PXXXXXXXX_XXXX_XX.p12"
     password = "XXXXXXXXXXXX"
     key.alias = XXXX
-    key.password = "XXXXXXXXXXXX"`
+    key.password = "XXXXXXXXXXXX"
+} `
 
 `oxalis.logging.config = logback-oxalis-outbound.xml`
 
@@ -18,6 +19,7 @@
     password = "XXXXXXXXXXXX"
     key.alias = XXXX
     key.password = "XXXXXXXXXXXX"`
+} `
 
 `oxalis.logging.config = logback-oxalis-outbound.xml`
 
