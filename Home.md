@@ -4,7 +4,7 @@ It comes with a basic command line tool for sending messages (oxalis-standalone)
 
 ## Technical Information
 
-The Latest technical news is available at : https://www.oxalis.network/technical-information
+The Latest technical news is available at: https://www.oxalis.network/technical-dialog-meeting
 
 ## Are you Contributor?
 
