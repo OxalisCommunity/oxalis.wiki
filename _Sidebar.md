@@ -10,3 +10,4 @@
 * [Peppol-Reporting](https://github.com/OxalisCommunity/oxalis/wiki/Peppol-Reporting)
 * [Known-Limitation-and-Strategic-decision](https://github.com/OxalisCommunity/oxalis/wiki/Known-Limitation-and-Strategic-decision)
 * [Troubleshooting](https://github.com/OxalisCommunity/oxalis/wiki/Troubleshooting)
+* [How-to-Post-Issue?](https://github.com/OxalisCommunity/oxalis/wiki/How-to-Post-Issue%3F)
