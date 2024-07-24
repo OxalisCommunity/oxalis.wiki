@@ -3,13 +3,15 @@
 * [Home](https://github.com/OxalisCommunity/oxalis/wiki)
 * [Governance-of-Oxalis](https://github.com/OxalisCommunity/oxalis/wiki/Governance-of-Oxalis)
 * [License-&-COPYRIGHT](https://github.com/OxalisCommunity/oxalis/wiki/License-&-COPYRIGHT)
+* [Supported-Profiles](https://github.com/OxalisCommunity/oxalis/wiki/Supported-Profiles)
 * [Installation-and-Configuration](https://github.com/OxalisCommunity/oxalis/wiki/Oxalis-Configuration)
 * [Usage-and-Integration](https://github.com/OxalisCommunity/oxalis/wiki/Usage-and-Integration)
 * [Onboarding-and-Testing](https://github.com/OxalisCommunity/oxalis/wiki/Onboarding-and-Testing)
-* [Supported-Profiles](https://github.com/OxalisCommunity/oxalis/wiki/Supported-Profiles)
+* [OpenPeppol-Testbed-and-Accreditation](https://github.com/OxalisCommunity/oxalis/wiki/OpenPeppol-Testbed-and-Accreditation)
 * [Peppol-Reporting](https://github.com/OxalisCommunity/oxalis/wiki/Peppol-Reporting)
 * [Known-Limitation-and-Strategic-decision](https://github.com/OxalisCommunity/oxalis/wiki/Known-Limitation-and-Strategic-decision)
 * [Troubleshooting](https://github.com/OxalisCommunity/oxalis/wiki/Troubleshooting)
 * [How-to-Post-Issue?](https://github.com/OxalisCommunity/oxalis/wiki/How-to-Post-Issue%3F)
 * [How-to-Contribute?](https://github.com/OxalisCommunity/oxalis/wiki/How-to-Contribute%3F)
+
 
