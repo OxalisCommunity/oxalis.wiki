@@ -9,6 +9,7 @@
 * [Usage-and-Integration](https://github.com/OxalisCommunity/oxalis/wiki/Usage-and-Integration)
 * [Onboarding-and-Testing and OpenPeppol-Testbed-and-Accreditation](https://github.com/OxalisCommunity/oxalis/wiki/OpenPeppol-Testbed-and-Accreditation)
 * [**Peppol PKI 2025**](https://github.com/OxalisCommunity/oxalis/wiki/Peppol-PKI-2025-%E2%80%90-MPKI8-to-DOTL)
+* [**CNAME to NAPTR**](https://github.com/OxalisCommunity/oxalis/wiki/CNAME-to-NAPTR)
 * [Peppol-Reporting](https://github.com/OxalisCommunity/oxalis/wiki/Peppol-Reporting)
 * [Known-Limitation-and-Strategic-decision](https://github.com/OxalisCommunity/oxalis/wiki/Known-Limitation-and-Strategic-decision)
 * [Troubleshooting](https://github.com/OxalisCommunity/oxalis/wiki/Troubleshooting)
