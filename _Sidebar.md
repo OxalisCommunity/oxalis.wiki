@@ -16,5 +16,3 @@
 * [How-to-Post-Issue?](https://github.com/OxalisCommunity/oxalis/wiki/How-to-Post-Issue%3F)
 * [How-to-Contribute?](https://github.com/OxalisCommunity/oxalis/wiki/How-to-Contribute%3F)
 * [Java 17 (LTS) Migration](https://github.com/OxalisCommunity/oxalis/wiki/Java-17-(LTS)-Migration)
-  * [Peppol Specification Migration Log](https://github.com/OxalisCommunity/oxalis/wiki/java17-migration%2F1-Peppol-Specification-Migration-Log)
-
