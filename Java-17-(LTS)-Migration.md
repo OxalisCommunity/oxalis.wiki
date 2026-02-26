@@ -39,7 +39,7 @@ This phase-wise approach will ensure a smooth transition to **Java 17** while mi
 
 | Repository | Java Version Update | Dependency Updates | Deprecation Handling |
 |------------|---------------------|--------------------|----------------------|
-| peppol-specifications | :white_check_mark: | :white_check_mark: |  |
+| peppol-specifications | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | pkix-ocsp |  |  |  |
 | commons-certvalidator |  |  |  |
 | vefa-peppol |  |  |  |
@@ -59,7 +59,7 @@ This phase-wise approach will ensure a smooth transition to **Java 17** while mi
 
 | Repository| Branch | Status | PR | Notes/Findings |
 |-----------|--------|--------|----|----------------|
-| peppol-specifications | | :hourglass_flowing_sand: | | [log](./java17-migration/1-Peppol-Specification-Migration-Log.md)|
+| peppol-specifications | `java17` | ✅ | :hourglass_flowing_sand: | [log](https://github.com/harsha-amarasiri/oxalis-ng-java17-migration-log/blob/master/1-peppol-specifications-migration-log.md)|
 | pkix-ocsp | | | |  [log](./java17-migration/2-PKIX-OCSP-Migration-Log.md) |
 | commons-validator | | | |  [log](./java17-migration/3-Commons-Validator-Migration-Log.md) |
 | vefa-peppol | | | | [log](./java17-migration/4-Vefa-Peppol-Migration-Log.md) |
